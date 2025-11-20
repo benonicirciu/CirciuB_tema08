@@ -1,0 +1,30 @@
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.exe.config
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.exe
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.pdb
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK.dll
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK.GLControl.dll
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK.xml
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\bin\Debug\OpenTK.GLControl.xml
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csprojResolveAssemblyReference.cache
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.Form1.resources
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.Properties.Resources.resources
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csproj.GenerateResource.Cache
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csproj.CoreCompileInputs.cache
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.exe
+C:\Users\epoc3\Desktop\OpenGL-OpenTK-EGC\EGC\NEW Labs\EGC_labs\09\OpenTK_lab05_1\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.pdb
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.exe.config
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.exe
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK_winforms_z02.pdb
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK.dll
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK.GLControl.dll
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK.xml
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\bin\Debug\OpenTK.GLControl.xml
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csproj.AssemblyReference.cache
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.Properties.Resources.resources
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csproj.GenerateResource.cache
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.csproj.CoreCompileInputs.cache
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_w.BDF396D2.Up2Date
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.exe
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.pdb
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.exe.config
+C:\Users\Beno\Desktop\OpenTK_lab_09\OpenTK_winforms_z02\obj\Debug\OpenTK_winforms_z02.LightObject.resources
